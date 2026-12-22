@@ -105,10 +105,10 @@ window.ILUSTRACOES = [
 // "links": any number of { "rotulo", "url" } buttons (GitHub, docs, paper, demo...).
 window.FERRAMENTAS = [
   {
-    "nome": "PDBTools.jl — visualization tools",
-    "status": "In development",
-    "descricao": "Visualization tools for molecular structures, being implemented in PDBTools.jl.",
-    "tags": ["Julia", "PDBTools.jl", "Visualization"],
+    "nome": "Visualization tools in PDBTools.jl",
+    "status": "Released",
+    "descricao": "Three visualization tools designed, implemented and contributed to PDBTools.jl by C. A. Tavares: a Hammer\u2013Aitoff projection for mapping viral surfaces, helical wheels coloured by coordination numbers obtained from molecular dynamics simulations, and 2D secondary-structure representations.",
+    "tags": ["Julia", "PDBTools.jl", "Hammer\u2013Aitoff projection", "Helical wheel", "2D secondary structure", "Molecular dynamics"],
     "links": [
       { "rotulo": "PDBTools.jl on GitHub", "url": "https://github.com/m3g/PDBTools.jl" }
     ]
