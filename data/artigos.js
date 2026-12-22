@@ -8,7 +8,7 @@ window.PERFIL = {
   "foto": "img/foto.jpg",
   "fotoAlt": "Portrait of Camila Assis Tavares",
   "bio": "I am a computational chemist and postdoctoral researcher at UNICAMP, Brazil, specializing in molecular dynamics, computational biophysics, and biomolecular modeling. My research focuses on molecular interactions in complex biological systems, combining computational methods, scientific programming, and data visualization.",
-  "resumo": "PhD Researcher in Computational Chemistry",
+  "resumo": "Postdoctoral Researcher in Computational Chemistry",
   "situacao": "Open to Postdoctoral Research Positions",
   "links": [
     {
