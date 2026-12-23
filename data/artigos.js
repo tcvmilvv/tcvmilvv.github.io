@@ -121,13 +121,6 @@ window.FERRAMENTAS = [
     "links": [
       { "rotulo": "Open the site", "url": "https://tcvmilvv.github.io/Termodinamica-Visual/index.html" }
     ]
-  },
-  {
-    "nome": "New tool",
-    "status": "Coming soon",
-    "descricao": "A new tool is being planned. Stay tuned.",
-    "tags": [],
-    "links": []
   }
 ];
 

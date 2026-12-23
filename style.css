@@ -140,8 +140,17 @@ a{ color: inherit; }
   margin: 1.5rem 0 1.6rem;
 }
 
-.resumo{
+/* Job title on the left, "Open to..." badge on the right, same line.
+   When they do not fit side by side, the badge wraps below, left-aligned. */
+.topo-linha{
+  display: flex; flex-wrap: wrap;
+  justify-content: space-between; align-items: center;
+  gap: 0.4rem 1.5rem;
   margin: 0 0 2.2rem;
+}
+
+.resumo{
+  margin: 0;
   padding: 0;
   list-style: none;
   display: flex; flex-wrap: wrap;
@@ -156,11 +165,10 @@ a{ color: inherit; }
 }
 .resumo li:last-child{ border-right: none; margin-right: 0; }
 
-/* A real block element, not a flex item — always on its own line below
-   the tags, however many (or few) tags .resumo ends up with. */
+/* Pink pill; sits on the right of .topo-linha. */
 .situacao{
   display: inline-block;
-  margin: 0.6rem 0 0;
+  margin: 0;
   border: 1.5px solid var(--destaque);
   border-radius: 999px;
   padding: 0.35rem 0.9rem;
