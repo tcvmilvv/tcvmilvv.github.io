@@ -114,6 +114,15 @@ window.FERRAMENTAS = [
     ]
   },
   {
+    "nome": "Termodin\u00e2mica Visual",
+    "status": "In development",
+    "descricao": "Interactive web simulations designed to support Physical Chemistry and Classical Thermodynamics classes. Each topic combines a simulation with guided questions, following a predict, manipulate and check approach. Content is being added chapter by chapter (in Portuguese).",
+    "tags": ["Physical chemistry", "Thermodynamics", "Teaching", "Interactive simulations", "JavaScript"],
+    "links": [
+      { "rotulo": "Open the site", "url": "https://tcvmilvv.github.io/Termodinamica-Visual/index.html" }
+    ]
+  },
+  {
     "nome": "New tool",
     "status": "Coming soon",
     "descricao": "A new tool is being planned. Stay tuned.",
